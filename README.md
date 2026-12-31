@@ -19,7 +19,7 @@
 <a id="impact"></a>
 ## Impact at a Glance
 
-<img src="./assets/impact.png" width="100%" alt="IT·AI·XR 교육 16년 이상, 국책 R&D 과제 참여·총괄 6건 납품 100%, 정부 평가 A등급 3건, AI Hub 공개 산출물 2건" />
+<img src="./assets/impact.png" width="100%" alt="IT·AI·XR 교육 20년 이상, 국책 R&D 과제 참여·총괄 6건 납품 100%, 정부 평가 A등급 3건, AI Hub 공개 산출물 2건" />
 
 <sub>경력기술서에 기재된 교육·연구개발 실적이며, R&D 성과 수치는 2023–2025년 수행 프로젝트 기준입니다.</sub>
 
